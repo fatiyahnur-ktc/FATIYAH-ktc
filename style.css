@@ -1,0 +1,50 @@
+body{
+background:white;
+font-family: Arial, sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.card{
+background:white;
+width:300px;
+padding:30px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+h1{
+font-size:32px;
+font-weight:bold;
+margin:10px 0;
+}
+
+.job{
+letter-spacing:3px;
+color:gray;
+margin-bottom:20px;
+}
+
+.menu a{
+display:inline-block;
+margin:8px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+.menu a:hover{
+color:gray;
+}
